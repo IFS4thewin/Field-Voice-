@@ -5,7 +5,7 @@
   "main": "example_onnx.js",
   "type": "module",
   "scripts": {
-    "start": "node example_onnx.js"
+    "start": "node init && node example_onnx.js"
   },
   "keywords": [
     "tts",

@@ -4,11 +4,16 @@
   "description": "TTS inference using ONNX Runtime for Web Browser",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview"
   },
-  "keywords": ["tts", "onnx", "speech-synthesis", "web"],
+  "keywords": [
+    "tts",
+    "onnx",
+    "speech-synthesis",
+    "web"
+  ],
   "author": "",
   "license": "MIT",
   "dependencies": {
